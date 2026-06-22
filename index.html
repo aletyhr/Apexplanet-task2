@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Task 2 Project</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <h2>My Task Manager</h2>
+    </nav>
+
+    <div class="container">
+      <div class="form-section">
+        <h3>Contact Form</h3>
+        <form id="contactForm">
+          <input type="text" id="name" placeholder="Name" />
+          <input type="email" id="email" placeholder="Email" />
+          <button type="submit">Submit</button>
+        </form>
+
+        <p id="message"></p>
+      </div>
+
+      <div class="todo-section">
+        <h3>To-Do List</h3>
+
+        <input type="text" id="taskInput" placeholder="Enter Task" />
+        <button onclick="addTask()">Add Task</button>
+
+        <ul id="taskList"></ul>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
